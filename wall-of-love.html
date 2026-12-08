@@ -144,6 +144,8 @@ function applyLang(l){
 }
 const q=new URLSearchParams(location.search);
 const MOD_K = (q.get("moderate")||"").trim();
+const PRE_NAME=(q.get("name")||"").slice(0,40), PRE_ABOUT=(q.get("about")||"").replace(/[^a-z0-9-]/gi,"").slice(0,30);
+if(PRE_NAME){ const w=document.getElementById("who"); if(w) w.value=PRE_NAME; }
 let MOD = false;
 const HOST_API="https://gatherwall-stripe-webhook.baba-analytix.workers.dev/host";
 const hostCall=(op,p)=>fetch(HOST_API,{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(Object.assign({op,ev:"love",key:MOD_K},p||{}))}).then(r=>r.json()).catch(()=>({ok:false}));
@@ -209,7 +211,7 @@ $("send").addEventListener("click",async()=>{
   try{ const last=+(localStorage.getItem("gw_love_msg")||0); if(Date.now()-last<25000){ err.textContent=t().errRate; err.style.display="block"; return; } }catch(e){}
   const btn=$("send"); btn.disabled=true; btn.textContent=t().sending;
   try{
-    const r=await fetch(FIREBASE_DB+"/love/messages.json",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({msg:msg.slice(0,400),from:from.slice(0,40),approved:false,ts:Date.now()})});
+    const r=await fetch(FIREBASE_DB+"/love/messages.json",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify(Object.assign({msg:msg.slice(0,400),from:from.slice(0,40),approved:false,ts:Date.now()},PRE_ABOUT?{about:PRE_ABOUT}:{}))});
     if(!r.ok) throw new Error("save failed");
     try{ localStorage.setItem("gw_love_msg",Date.now()); }catch(e){}
     $("msg").value=""; $("who").value=""; $("cc").textContent="0";
