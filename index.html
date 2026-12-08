@@ -672,9 +672,15 @@ var REAL_KEEPSAKES=[
     tag:{en:'Remembrance',fr:'Souvenir',es:'Recuerdo',de:'Erinnerung',cs:'Vzpomínka'},
     t:{en:'A song for Dad',fr:'Une chanson pour Papa',es:'Una canción para papá',de:'Ein Lied für Papa',cs:'Píseň pro tátu'},
     s:{en:"Our founder's own family: a song for Dad's 3-year remembrance, from his children, with his photos and a sing-along.",fr:"La famille de notre fondateur : une chanson pour les 3 ans de la disparition de Papa, de la part de ses enfants, avec ses photos et les paroles.",es:"La familia de nuestro fundador: una canción para el tercer aniversario de papá, de parte de sus hijos, con sus fotos y la letra.",de:"Die Familie unseres Gründers: ein Lied zum dritten Todestag von Papa, von seinen Kindern, mit seinen Fotos und Text zum Mitsingen.",cs:"Rodina našeho zakladatele: píseň k třetímu výročí úmrtí táty, od jeho dětí, s jeho fotkami a textem ke zpívání."},
-    q:null }
-  /* Mira & Domča: approved 16 Nov 2026 (photos: Marek Mach, approved). Add their review as q:{text:{...},who:'Mira & Domča'} when it arrives.
-     Sam's 70th: add after 6 Dec 2026 and only with the family's yes. */
+    q:null },
+  { id:'sam70', img:'img/sam70-song-card.jpg', audio:'sam70-song-v6b.mp3', link:null,
+    tag:{en:'70th birthday',fr:'70 ans',es:'70 cumpleaños',de:'70. Geburtstag',cs:'70. narozeniny'},
+    t:{en:'Brother Sam at 70',fr:'Brother Sam a 70 ans',es:'Brother Sam cumple 70',de:'Brother Sam wird 70',cs:'Brother Sam slaví 70'},
+    s:{en:'An English–Yoruba song written from his life, played at his 70th birthday service with the lights down.',fr:'Une chanson en anglais et en yoruba écrite à partir de sa vie, jouée lumières éteintes lors de la célébration de ses 70 ans.',es:'Una canción en inglés y yoruba escrita a partir de su vida, que sonó con las luces apagadas en la celebración de sus 70 años.',de:'Ein Lied auf Englisch und Yoruba über sein Leben, gespielt bei der Feier zu seinem 70. Geburtstag bei gedimmtem Licht.',cs:'Píseň v angličtině a jorubštině napsaná podle jeho života. Zazněla při oslavě jeho 70. narozenin se zhasnutými světly.'},
+    q:{text:{en:'The lights were turned off to watch. The hush, and then the oohs and aahs in the auditorium… and Sam: ‘Whaaaat? Aww, my mummy!’'},who:'Sister Biola'} }
+  /* Sam's 70th: approved by Sister Biola 8 Dec 2026 as SONG ONLY, no pictures of Sam. Keep link:null (keepsake and lyrics pages show his photos).
+     Mira & Domča: approved 16 Nov 2026 (photos: Marek Mach, approved). Add their review as q:{text:{...},who:'Mira & Domča'} when it arrives.
+     */
 ];
 function renderReal(){
   var L=(typeof guestLang!=='undefined'&&guestLang)||'en', sec=document.getElementById('hc-real'); if(!sec) return;
@@ -695,7 +701,7 @@ function renderReal(){
     c.innerHTML=media+'<div class="rk-b"><h3></h3><p class="rk-s"></p>'+(k.q?'<p class="rk-q"></p>':'')+'<div class="rk-act">'+(k.audio?'<button class="rk-play" type="button"></button>':'')+'<a target="_blank" rel="noopener"></a></div></div>';
     c.querySelector('h3').textContent=g(k.t); c.querySelector('.rk-s').textContent=g(k.s);
     if(k.q){ c.querySelector('.rk-q').textContent='“'+g(k.q.text)+'” — '+k.q.who; }
-    var a=c.querySelector('.rk-act a'); a.href=k.link; a.textContent=g(T.open);
+    var a=c.querySelector('.rk-act a'); if(k.link){ a.href=k.link; a.textContent=g(T.open); } else a.remove();
     if(k.audio){ var b=c.querySelector('.rk-play'); b.textContent=g(T.play); b.onclick=function(){
       var au=window._rkAudio; if(au&&au._id===k.id&&!au.paused){ au.pause(); b.textContent=g(T.play); return; }
       if(au){ au.pause(); document.querySelectorAll('#rk_rail .rk-play').forEach(function(x){ x.textContent=g(T.play); }); }
