@@ -554,6 +554,8 @@ body.kioskmode header.nav{display:none;}
 #screen-door .hc-cap b{display:block;font-family:Fraunces,Georgia,serif;font-size:clamp(22px,3vw,32px);font-weight:600}
 #screen-door .hc-cap span{opacity:.8;font-size:15px}
 @media(max-width:640px){#screen-door .hc-film{aspect-ratio:4/5}#screen-door .hc-cap{display:none}}
+#screen-door .hc-film.hc-vert{aspect-ratio:9/16!important;max-width:380px;margin:0 auto;border-radius:26px}
+#screen-door .hc-film.hc-vert video{object-fit:contain;opacity:1;background:#121a16}
 #screen-door .hc-sec{max-width:1080px;margin:0 auto;padding:110px 22px 0}
 #screen-door .hc-h2{font-family:Fraunces,Georgia,serif;font-weight:600;font-size:clamp(34px,5vw,52px);letter-spacing:-.015em;text-align:center;line-height:1.08;color:#1d1d1f}
 #screen-door .hc-lede{text-align:center;color:#6e6e73;font-size:19px;margin:14px auto 0;max-width:36ch;line-height:1.45}
@@ -629,13 +631,11 @@ body.kioskmode header.nav{display:none;}
 </header>
 
 <section class="hc-show hc-r">
-  <div class="hc-film">
-    <video id="heroVid" src="tp/tom-priya-hero.mp4" poster="tp/tom-priya-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
-    <button type="button" id="heroSnd" onclick="var v=document.getElementById('heroVid');v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play();}this.textContent=v.muted?'🔇 Tap for sound':'🔊 Sound on';" style="position:absolute;left:14px;bottom:14px;z-index:2;background:rgba(0,0,0,.6);color:#fff;border:1px solid rgba(255,255,255,.4);border-radius:999px;padding:8px 14px;font:600 13px Inter,sans-serif;cursor:pointer">🔇 Tap for sound</button>
-    <a href="sample-keepsake.html" style="position:absolute;right:14px;top:14px;background:#fff;color:#1d1d1f;font:600 13px Inter,sans-serif;padding:7px 13px;border-radius:999px;text-decoration:none;z-index:2">See how it's delivered ›</a>
-    <span id="hc-sample" style="position:absolute;left:14px;top:14px;background:rgba(0,0,0,.5);color:#fff;font:600 12px Inter,sans-serif;padding:4px 10px;border-radius:999px">Sample film</span>
-    <div class="hc-cap"><b data-hc="film_t">Tom &amp; Priya</b><span data-hc="film_s">A GatherWall keepsake: their photos, their story, their song.</span></div>
+  <div class="hc-film hc-vert">
+    <video id="heroVid" src="tp/family-demo.mp4" poster="tp/family-demo-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+    <button type="button" id="heroSnd" onclick="var v=document.getElementById('heroVid');v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play();}this.textContent=v.muted?'🔇 Tap for sound':'🔊 Sound on';" style="position:absolute;left:12px;bottom:12px;z-index:2;background:rgba(0,0,0,.6);color:#fff;border:0;border-radius:999px;padding:7px 13px;font:600 12.5px Inter,sans-serif;cursor:pointer">🔇 Tap for sound</button>
   </div>
+  <p style="text-align:center;margin-top:14px;font-size:14px"><a href="sample-keepsake.html" style="color:#2E7D5B;font-weight:600;text-decoration:none">See how a finished keepsake is delivered ›</a></p>
 </section>
 
 <section class="hc-quote hc-r">
