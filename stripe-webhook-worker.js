@@ -37,7 +37,7 @@ const ALERT_FROM = 'orders@gatherwall.com';
 const ALERT_TO = 'baba.analytix@gmail.com';
 const NAMES = {
   'live-tribute-wall':'Live Tribute Wall','memory-wall':'Memory Wall reveal','memorial-eulogy':'Memorial page',
-  'animated-keepsake-story':'Keepsake Song ($39) + animated keepsake','song-of-your-night':'Song of Your Night ($39)',
+  'animated-keepsake-story':'Keepsake Song ($39) + animated keepsake','song-of-your-night':'Song of Your Night ($19)',
   'story-film':'STORY FILM — made for you','wedding-keepsake':'WEDDING KEEPSAKE — made for you',
   'wedding-keepsake-signature':'WEDDING KEEPSAKE SIGNATURE — made for you','signature-celebration':'SIGNATURE CELEBRATION — made for you','wall-pro':'Wall Pro (monthly)'
 };
