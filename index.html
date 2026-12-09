@@ -620,11 +620,11 @@ body.kioskmode header.nav{display:none;}
 
 <header class="hc-hero">
   <div class="hc-eye" data-hc="eye">Birthdays · Weddings · Anniversaries · In memory</div>
-  <h1 class="hc-h1" data-hc="h1">Celebrate the people you love.</h1>
-  <p class="hc-sub" data-hc="sub">Messages, songs and films that bring everyone together.</p>
+  <h1 class="hc-h1" data-hc="h1">Everyone who loves them, in one place.</h1>
+  <p class="hc-sub" data-hc="sub">Family and friends send messages and photos from their phones. We turn them into a live wall, an original song and a film to keep.</p>
   <div class="hc-ctas">
-    <a class="hc-pill" href="#hc-products" onclick="document.getElementById('hc-products').scrollIntoView({behavior:'smooth'});return false;" data-hc="cta_find">Find your keepsake</a>
-    <a class="hc-tl" href="examples.html" data-hc="cta_work">See our work ›</a>
+    <a class="hc-pill" href="#hc-products" onclick="document.getElementById('hc-products').scrollIntoView({behavior:'smooth'});return false;" data-hc="cta_find">For someone you love</a>
+    <a class="hc-tl" href="pro/?from=home&amp;c=hero" data-hc="cta_work">For DJs, venues &amp; planners ›</a>
   </div>
 </header>
 
@@ -636,6 +636,11 @@ body.kioskmode header.nav{display:none;}
     <span id="hc-sample" style="position:absolute;left:14px;top:14px;background:rgba(0,0,0,.5);color:#fff;font:600 12px Inter,sans-serif;padding:4px 10px;border-radius:999px">Sample film</span>
     <div class="hc-cap"><b data-hc="film_t">Tom &amp; Priya</b><span data-hc="film_s">A GatherWall keepsake: their photos, their story, their song.</span></div>
   </div>
+</section>
+
+<section class="hc-quote hc-r">
+  <blockquote data-hc="q">“I built the very first one of these for my wife, Veronika — her life story, set to a song written just for her. Watching her face as it played, and feeling the whole room go quiet, I knew we'd captured something money can't buy. That feeling is exactly what I want every family to have — and it's why GatherWall exists.”</blockquote>
+  <small data-hc="q_by">Yomi · Founder of GatherWall</small>
 </section>
 
 <!-- Real keepsakes: only real work from real families, shown with their clear permission.
@@ -808,14 +813,10 @@ document.addEventListener('DOMContentLoaded',renderReal);
   <p class="hc-more hc-r" style="margin-top:22px" data-hch="ideas">Ideas: <a href="christmas.html">🎄 Christmas from far away</a> · <a href="gift-for-parents-in-nigeria.html">a gift for parents in Nigeria</a> · <a href="nigerian-70th-birthday-ideas.html">70th birthday ideas</a> · <a href="yoruba-birthday-song.html">a Yoruba birthday song</a> · <a href="owambe-tribute-wall.html">a wall for your owambe</a> · <a href="nigerian-wedding-keepsake.html">wedding keepsakes</a> · <a href="nigerian-burial-memorial-page.html">a memorial page</a></p>
 </section>
 
-<section class="hc-quote hc-r">
-  <blockquote data-hc="q">“I built the very first one of these for my wife, Veronika — her life story, set to a song written just for her. Watching her face as it played, and feeling the whole room go quiet, I knew we'd captured something money can't buy. That feeling is exactly what I want every family to have — and it's why GatherWall exists.”</blockquote>
-  <small data-hc="q_by">Yomi · Founder of GatherWall</small>
-</section>
 
 <section class="hc-close">
   <h2 class="hc-h2 hc-r" data-hc="cl_h2">Who will you celebrate?</h2>
-  <div class="hc-ctas hc-r"><a class="hc-pill" href="#hc-products" onclick="document.getElementById('hc-products').scrollIntoView({behavior:'smooth'});return false;" data-hc="cta_find">Find your keepsake</a></div>
+  <div class="hc-ctas hc-r"><a class="hc-pill" href="#hc-products" onclick="document.getElementById('hc-products').scrollIntoView({behavior:'smooth'});return false;" data-hc="cta_find">For someone you love</a></div>
   <div class="hc-cap-box">
     <b data-hc="cap_b">Not ready today?</b><span data-hc="cap_s">Get one free sample verse for someone you love, and early offers.</span>
     <div class="eo-capture" id="eoMount"></div>
@@ -2002,9 +2003,9 @@ const HC=(function(){
   en:{
     nav_walls:"Tribute Walls",nav_songs:"Songs",nav_made:"Made for you",nav_work:"Our work",
     eye:"Birthdays · Weddings · Anniversaries · In memory",
-    h1:"Celebrate the people you love.",
-    sub:"Messages, songs and films that bring everyone together.",
-    cta_find:"Find your keepsake",cta_work:"See our work ›",
+    h1:"Everyone who loves them, in one place.",
+    sub:"Family and friends send messages and photos from their phones. We turn them into a live wall, an original song and a film to keep.",
+    cta_find:"For someone you love",cta_work:"For DJs, venues & planners ›",
     film_t:"Tom & Priya",film_s:"A sample: how every keepsake is delivered, with the film, the song and the guests' words.",
     p_h2:"Three ways to say it.",p_lede:"Do it yourself in minutes, or let us make something unforgettable for you.",
     c1_tag:"Tribute Wall",c1_h3:"Everyone's words, in one place.",c1_p:"Share one link. Family and friends add messages and photos, and it's all revealed on the day, on any screen.",c1_price:"From $9 · ready instantly",c1_btn:"Start free",
@@ -2028,9 +2029,9 @@ const HC=(function(){
   fr:{
     nav_walls:"Murs d'hommage",nav_songs:"Chansons",nav_made:"Sur mesure",nav_work:"Nos réalisations",
     eye:"Anniversaires · Mariages · Noces · En mémoire",
-    h1:"Célébrez ceux que vous aimez.",
-    sub:"Des messages, des chansons et des films qui rassemblent tout le monde.",
-    cta_find:"Trouvez votre souvenir",cta_work:"Voir nos réalisations ›",
+    h1:"Tous ceux qui les aiment, réunis en un seul endroit.",
+    sub:"La famille et les amis envoient messages et photos depuis leur téléphone. Nous en faisons un mur en direct, une chanson originale et un film à garder.",
+    cta_find:"Pour un être cher",cta_work:"Pour DJ, lieux et organisateurs ›",
     film_t:"Tom & Priya",film_s:"Un exemple : comment chaque souvenir est livré, avec le film, la chanson et les mots des invités.",
     p_h2:"Trois façons de le dire.",p_lede:"Faites-le vous-même en quelques minutes, ou laissez-nous créer pour vous quelque chose d'inoubliable.",
     c1_tag:"Mur d'hommage",c1_h3:"Les mots de chacun, réunis au même endroit.",c1_p:"Partagez un seul lien. Famille et amis ajoutent messages et photos, et tout est dévoilé le jour J, sur n'importe quel écran.",c1_price:"Dès $9 · prêt instantanément",c1_btn:"Commencer gratuitement",
@@ -2054,9 +2055,9 @@ const HC=(function(){
   es:{
     nav_walls:"Muros de homenaje",nav_songs:"Canciones",nav_made:"Hecho para ti",nav_work:"Nuestro trabajo",
     eye:"Cumpleaños · Bodas · Aniversarios · In memoriam",
-    h1:"Celebra a las personas que quieres.",
-    sub:"Mensajes, canciones y películas que unen a todos.",
-    cta_find:"Encuentra tu recuerdo",cta_work:"Mira nuestro trabajo ›",
+    h1:"Todos los que los quieren, en un solo lugar.",
+    sub:"Familia y amigos envían mensajes y fotos desde el móvil. Los convertimos en un muro en directo, una canción original y una película para guardar.",
+    cta_find:"Para alguien que quieres",cta_work:"Para DJ, salones y organizadores ›",
     film_t:"Tom & Priya",film_s:"Un ejemplo: así se entrega cada recuerdo, con la película, la canción y las palabras de los invitados.",
     p_h2:"Tres formas de decirlo.",p_lede:"Hazlo tú mismo en minutos, o deja que creemos algo inolvidable para ti.",
     c1_tag:"Muro de homenaje",c1_h3:"Las palabras de todos, en un solo lugar.",c1_p:"Comparte un solo enlace. Familiares y amigos añaden mensajes y fotos, y todo se revela el gran día, en cualquier pantalla.",c1_price:"Desde $9 · listo al instante",c1_btn:"Empieza gratis",
@@ -2080,9 +2081,9 @@ const HC=(function(){
   de:{
     nav_walls:"Grußwände",nav_songs:"Songs",nav_made:"Für dich gemacht",nav_work:"Unsere Arbeiten",
     eye:"Geburtstage · Hochzeiten · Jubiläen · In Erinnerung",
-    h1:"Feiere die Menschen, die du liebst.",
-    sub:"Botschaften, Songs und Filme, die alle zusammenbringen.",
-    cta_find:"Finde dein Andenken",cta_work:"Unsere Arbeiten ansehen ›",
+    h1:"Alle, die sie lieben, an einem Ort.",
+    sub:"Familie und Freunde schicken Nachrichten und Fotos vom Handy. Daraus machen wir eine Live-Wand, ein eigenes Lied und einen Film zum Behalten.",
+    cta_find:"Für einen geliebten Menschen",cta_work:"Für DJs, Locations & Planer ›",
     film_t:"Tom & Priya",film_s:"Ein Beispiel: So wird jedes Andenken geliefert, mit Film, Song und den Worten der Gäste.",
     p_h2:"Drei Wege, es zu sagen.",p_lede:"Mach es selbst in wenigen Minuten – oder lass uns etwas Unvergessliches für dich gestalten.",
     c1_tag:"Grußwand",c1_h3:"Die Worte aller, an einem Ort.",c1_p:"Teile einen Link. Familie und Freunde fügen Nachrichten und Fotos hinzu – enthüllt wird alles am großen Tag, auf jedem Bildschirm.",c1_price:"Ab $9 · sofort bereit",c1_btn:"Kostenlos starten",
@@ -2106,9 +2107,9 @@ const HC=(function(){
   cs:{
     nav_walls:"Zdi vzkazů",nav_songs:"Písně",nav_made:"Na míru",nav_work:"Naše práce",
     eye:"Narozeniny · Svatby · Výročí · Na památku",
-    h1:"Oslavte ty, které milujete.",
-    sub:"Vzkazy, písně a filmy, které spojí všechny dohromady.",
-    cta_find:"Najděte svou památku",cta_work:"Podívejte se na naši práci ›",
+    h1:"Všichni, kdo je mají rádi, na jednom místě.",
+    sub:"Rodina a přátelé posílají vzkazy a fotky z mobilu. My z nich uděláme živou zeď, originální píseň a film na památku.",
+    cta_find:"Pro někoho blízkého",cta_work:"Pro DJ, podniky a koordinátory ›",
     film_t:"Tom & Priya",film_s:"Ukázka: takhle dostanete každý dárek, s filmem, písní a slovy hostů.",
     p_h2:"Tři způsoby, jak to říct.",p_lede:"Zvládněte to sami za pár minut, nebo nás nechte vytvořit pro vás něco nezapomenutelného.",
     c1_tag:"Zeď vzkazů",c1_h3:"Slova všech na jednom místě.",c1_p:"Sdílejte jeden odkaz. Rodina a přátelé přidají vzkazy a fotky a vše se odhalí ve velký den, na jakékoli obrazovce.",c1_price:"Od $9 · hotovo okamžitě",c1_btn:"Začít zdarma",
@@ -2477,6 +2478,7 @@ function createWall(){
     if(e.opts) Object.keys(e.opts).forEach(k=>{ if(e.opts[k]===undefined) delete e.opts[k]; });
     saveEvent(e, ok=>{
       if(ok===false){ toast('Could not save your wall — check your connection and try again'); return; }
+      try{ window.gwTrack&&window.gwTrack('plans','wall-draft'); }catch(_){}
       showShare(e); // preview / publish screen
     });
   }catch(err){
