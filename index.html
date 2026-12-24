@@ -632,7 +632,7 @@ body.kioskmode header.nav{display:none;}
 
 <section class="hc-show hc-r">
   <div class="hc-film hc-vert">
-    <video id="heroVid" src="tp/wedding-demo.mp4" poster="tp/wedding-demo-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+    <video id="heroVid" src="tp/wedding-demo.mp4?v=2" poster="tp/wedding-demo-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
     <button type="button" id="heroSnd" onclick="var v=document.getElementById('heroVid');v.muted=!v.muted;if(!v.muted){v.currentTime=0;v.play();}this.textContent=v.muted?'🔇 Tap for sound':'🔊 Sound on';" style="position:absolute;left:12px;bottom:12px;z-index:2;background:rgba(0,0,0,.6);color:#fff;border:0;border-radius:999px;padding:7px 13px;font:600 12.5px Inter,sans-serif;cursor:pointer">🔇 Tap for sound</button>
   </div>
   <p style="text-align:center;margin-top:14px;font-size:14px"><a href="sample-keepsake.html" style="color:#2E7D5B;font-weight:600;text-decoration:none">See how a finished keepsake is delivered ›</a></p>
@@ -904,8 +904,8 @@ document.addEventListener('DOMContentLoaded',renderReal);
 <section id="pricing">
   <div class="wrap">
     <div class="section-head"><span class="pill" id="h_priPill">Live Tribute Wall · pricing</span>
-      <h2 id="h_priH2">Simple pricing — pay per event, or go monthly</h2>
-      <p data-i18n="priSub">Run a single celebration, or — if you're a DJ, MC, planner or venue — go monthly and use it across every booking. Prices in USD.</p>
+      <h2 id="h_priH2">Simple pricing — pay per event</h2>
+      <p data-i18n="priSub">Pay only for the celebrations you run. No monthly fee. DJs, MCs, planners and venues: your first event is free, then $4 an event. Prices in USD.</p>
       <p class="muted" style="font-size:13.5px;margin-top:8px;">Prices are in USD and include any applicable taxes. The price you see is the price you pay.</p></div>
 
     <div class="pg-label" data-i18n="prG1">Pay per event</div>
@@ -1495,7 +1495,7 @@ const HOME_I18N={
     heroLead:"Guests scan a code or tap a tablet, leave a message or photo, and it appears live on screen — a wall of tributes building all night for the person who matters. Weddings, big birthdays, retirements, memorials and more.",
     cta1:"Create yours — free to try",cta2:"See a live wall ▸",heroNote:"No app for guests · Works on any phone · Your event, your colours.",
     howPill:"How it works",howH2:"Three steps to a wall of love",fmtPill:"Choose your experience",fmtH2:"One platform, many ways to honour a moment",
-    priPill:"Live Tribute Wall · pricing",priH2:"Simple pricing — pay per event, or go monthly",vibPill:"One platform, every occasion",vibH2:"Each wall, styled to the moment",
+    priPill:"Live Tribute Wall · pricing",priH2:"Simple pricing — pay per event",vibPill:"One platform, every occasion",vibH2:"Each wall, styled to the moment",
     howSub:"Set it up in minutes. Guests do the rest.",
     step1T:"Create the event",step1B:"Name the guest of honour, pick the occasion, choose your colours. Your wall is ready instantly.",
     step2T:"Guests leave tributes",step2B:"Share a QR code or stand a tablet at the door. Guests add a message or photo in seconds — no app needed.",
@@ -1508,7 +1508,7 @@ const HOME_I18N={
     fmtWallT:"Live Tribute Wall",fmtWallB:"Guests post live; tributes float onto the big screen all evening. Birthdays, weddings, retirements, corporate.",fmtWallP:"From $9 / event",fmtWallC:"Create a wall ▸",
     fmtMemT:"Memorial & Eulogy",fmtMemB:"For a funeral or memorial service — a life story and eulogy, candle-lighting, a life timeline, and shared memories. A lasting place to remember, online to keep.",fmtMemP:"$9 one-time",fmtMemC:"Create a memorial ▸",
     fmtKeepT:"Keepsake Song",fmtKeepB:"An original song written from their story, with their photos and the lyrics moving together. Read the lyrics free first; ready in minutes.",fmtKeepP:"$19 one-time",fmtKeepC:"Create your keepsake ▸",
-    priSub:"Run a single celebration, or — if you're a DJ, MC, planner or venue — go monthly and use it across every booking. Prices in USD.",
+    priSub:"Pay only for the celebrations you run. No monthly fee. DJs, MCs, planners and venues: your first event is free, then $4 an event. Prices in USD.",
     prG1:"Pay per event",prG2:"Monthly — for DJs, MCs, planners & venues",
     prBasicT:"Basic",prBasicU:" / event",prBasicD:"A clean wall for one celebration.",prBasicA:"Up to 30 posts",prBasicB:"Photos + text tributes",prBasicC:"Live auto-scrolling big screen",
     prPlusT:"Plus",prPlusU:" / event",prPlusD:"More guests, with a slideshow.",prPlusA:"Up to 100 posts",prPlusB:"Photos + text tributes",prPlusC:"Slideshow playback on screen",
@@ -1526,7 +1526,7 @@ const HOME_I18N={
     heroLead:"Les invités scannent un code ou utilisent une tablette, laissent un message ou une photo, et tout s'affiche en direct à l'écran — un mur d'hommages qui se construit toute la soirée pour la personne qui compte. Mariages, grands anniversaires, départs en retraite, hommages et plus encore.",
     cta1:"Créez le vôtre — essai gratuit",cta2:"Voir un mur en direct ▸",heroNote:"Aucune appli pour les invités · Sur tout téléphone · Votre événement, vos couleurs.",
     howPill:"Comment ça marche",howH2:"Trois étapes vers un mur d'amour",fmtPill:"Choisissez votre expérience",fmtH2:"Une plateforme, mille façons d'honorer un moment",
-    priPill:"Mur d'hommage en direct · tarifs",priH2:"Tarifs simples — à l'événement ou au mois",vibPill:"Une plateforme, chaque occasion",vibH2:"Chaque mur, au style du moment",
+    priPill:"Mur d'hommage en direct · tarifs",priH2:"Tarifs simples — à l'événement",vibPill:"Une plateforme, chaque occasion",vibH2:"Chaque mur, au style du moment",
     howSub:"Préparez-le en quelques minutes. Les invités font le reste.",
     step1T:"Créez l'événement",step1B:"Nommez la personne à l'honneur, choisissez l'occasion et vos couleurs. Votre mur est prêt instantanément.",
     step2T:"Les invités laissent des hommages",step2B:"Partagez un QR code ou posez une tablette à l'entrée. Les invités ajoutent un message ou une photo en quelques secondes — sans appli.",
@@ -1539,7 +1539,7 @@ const HOME_I18N={
     fmtWallT:"Mur d'hommage en direct",fmtWallB:"Les invités publient en direct ; les hommages défilent sur grand écran toute la soirée. Anniversaires, mariages, retraites, entreprise.",fmtWallP:"À partir de 9 $ / événement",fmtWallC:"Créer un mur ▸",
     fmtMemT:"Mémorial & Hommage",fmtMemB:"Pour des obsèques ou une cérémonie d'hommage — récit de vie et éloge funèbre, allumage de bougies, frise chronologique et souvenirs partagés. Un lieu durable pour se souvenir, conservé en ligne.",fmtMemP:"9 $ · paiement unique",fmtMemC:"Créer un mémorial ▸",
     fmtKeepT:"Chanson-souvenir",fmtKeepB:"Une chanson originale écrite à partir de leur histoire, avec leurs photos et les paroles qui défilent. Lisez les paroles gratuitement ; prête en quelques minutes.",fmtKeepP:"19 $ · paiement unique",fmtKeepC:"Créer le souvenir ▸",
-    priSub:"Pour une seule fête, ou — si vous êtes DJ, animateur, organisateur ou salle — passez au mois et utilisez-le à chaque prestation. Prix en USD.",
+    priSub:"Vous ne payez que les fêtes que vous organisez. Sans abonnement. DJ, animateurs, organisateurs et salles : premier événement offert, puis 4 $ par événement. Prix en USD.",
     prG1:"À l'événement",prG2:"Au mois — pour DJ, animateurs, organisateurs & salles",
     prBasicT:"Basique",prBasicU:" / événement",prBasicD:"Un mur épuré pour une fête.",prBasicA:"Jusqu'à 30 messages",prBasicB:"Photos + textes",prBasicC:"Grand écran à défilement automatique",
     prPlusT:"Plus",prPlusU:" / événement",prPlusD:"Plus d'invités, avec diaporama.",prPlusA:"Jusqu'à 100 messages",prPlusB:"Photos + textes",prPlusC:"Diaporama à l'écran",
@@ -1557,7 +1557,7 @@ const HOME_I18N={
     heroLead:"Los invitados escanean un código o usan una tablet, dejan un mensaje o una foto, y aparece en directo en la pantalla — un muro de homenajes que crece toda la noche para la persona que importa. Bodas, grandes cumpleaños, jubilaciones, homenajes y mucho más.",
     cta1:"Crea el tuyo — prueba gratis",cta2:"Ver un muro en directo ▸",heroNote:"Sin app para invitados · En cualquier móvil · Tu evento, tus colores.",
     howPill:"Cómo funciona",howH2:"Tres pasos hacia un muro de amor",fmtPill:"Elige tu experiencia",fmtH2:"Una plataforma, muchas formas de honrar un momento",
-    priPill:"Muro de homenaje en directo · precios",priH2:"Precios simples — por evento o al mes",vibPill:"Una plataforma, cada ocasión",vibH2:"Cada muro, al estilo del momento",
+    priPill:"Muro de homenaje en directo · precios",priH2:"Precios simples — por evento",vibPill:"Una plataforma, cada ocasión",vibH2:"Cada muro, al estilo del momento",
     howSub:"Configúralo en minutos. Los invitados hacen el resto.",
     step1T:"Crea el evento",step1B:"Nombra a la persona homenajeada, elige la ocasión y tus colores. Tu muro está listo al instante.",
     step2T:"Los invitados dejan homenajes",step2B:"Comparte un código QR o pon una tablet en la entrada. Los invitados añaden un mensaje o foto en segundos — sin app.",
@@ -1570,7 +1570,7 @@ const HOME_I18N={
     fmtWallT:"Muro de homenaje en directo",fmtWallB:"Los invitados publican en directo; los homenajes recorren la gran pantalla toda la noche. Cumpleaños, bodas, jubilaciones, empresa.",fmtWallP:"Desde 9 $ / evento",fmtWallC:"Crear un muro ▸",
     fmtMemT:"Memorial y Homenaje",fmtMemB:"Para un funeral o una ceremonia de homenaje — una historia de vida y un elogio, encendido de velas, una línea de tiempo y recuerdos compartidos. Un lugar duradero para recordar, conservado en línea.",fmtMemP:"9 $ · pago único",fmtMemC:"Crear un memorial ▸",
     fmtKeepT:"Canción Recuerdo",fmtKeepB:"Una canción original escrita a partir de su historia, con sus fotos y la letra en movimiento. Lee la letra gratis primero; lista en minutos.",fmtKeepP:"19 $ · pago único",fmtKeepC:"Crear el recuerdo ▸",
-    priSub:"Para una sola celebración, o — si eres DJ, presentador, organizador o local — pásate al mes y úsalo en cada evento. Precios en USD.",
+    priSub:"Paga solo por las celebraciones que hagas. Sin cuota mensual. DJ, presentadores, organizadores y locales: primer evento gratis, luego 4 $ por evento. Precios en USD.",
     prG1:"Por evento",prG2:"Al mes — para DJ, presentadores, organizadores y locales",
     prBasicT:"Básico",prBasicU:" / evento",prBasicD:"Un muro limpio para una celebración.",prBasicA:"Hasta 30 publicaciones",prBasicB:"Fotos + textos",prBasicC:"Pantalla con desplazamiento automático",
     prPlusT:"Plus",prPlusU:" / evento",prPlusD:"Más invitados, con presentación.",prPlusA:"Hasta 100 publicaciones",prPlusB:"Fotos + textos",prPlusC:"Presentación en pantalla",
@@ -1588,7 +1588,7 @@ const HOME_I18N={
     heroLead:"Hosté naskenují kód nebo použijí tablet, zanechají vzkaz nebo fotku a vše se živě objeví na obrazovce — zeď vzkazů, která roste celý večer pro toho, na kom záleží. Svatby, velká výročí, odchody do důchodu, vzpomínky a mnoho dalšího.",
     cta1:"Vytvořte to své — zkuste zdarma",cta2:"Zobrazit živou zeď ▸",heroNote:"Žádná aplikace pro hosty · Na každém telefonu · Vaše akce, vaše barvy.",
     howPill:"Jak to funguje",howH2:"Tři kroky ke zdi plné lásky",fmtPill:"Vyberte si zážitek",fmtH2:"Jedna platforma, mnoho způsobů, jak uctít okamžik",
-    priPill:"Živá zeď vzkazů · ceník",priH2:"Jednoduché ceny — za akci nebo měsíčně",vibPill:"Jedna platforma, každá příležitost",vibH2:"Každá zeď ve stylu okamžiku",
+    priPill:"Živá zeď vzkazů · ceník",priH2:"Jednoduché ceny — za akci",vibPill:"Jedna platforma, každá příležitost",vibH2:"Každá zeď ve stylu okamžiku",
     howSub:"Nastavíte to za pár minut. Zbytek udělají hosté.",
     step1T:"Vytvořte akci",step1B:"Zadejte oslavence, vyberte příležitost a barvy. Vaše zeď je hned připravená.",
     step2T:"Hosté zanechávají vzkazy",step2B:"Sdílejte QR kód nebo postavte tablet u vchodu. Hosté přidají vzkaz nebo fotku během pár vteřin — bez aplikace.",
@@ -1601,7 +1601,7 @@ const HOME_I18N={
     fmtWallT:"Živá zeď vzkazů",fmtWallB:"Hosté přispívají živě; vzkazy plují přes velkou obrazovku celý večer. Narozeniny, svatby, odchody do důchodu, firmy.",fmtWallP:"Od 9 $ / akce",fmtWallC:"Vytvořit zeď ▸",
     fmtMemT:"Vzpomínka & Rozloučení",fmtMemB:"Pro pohřeb nebo smuteční obřad — životní příběh a smuteční řeč, zapalování svíček, časová osa života a sdílené vzpomínky. Trvalé místo pro vzpomínání, uchované online.",fmtMemP:"9 $ · jednorázově",fmtMemC:"Vytvořit vzpomínku ▸",
     fmtKeepT:"Píseň na míru",fmtKeepB:"Originální píseň napsaná podle jejich příběhu, s jejich fotkami a textem. Text si přečtete zdarma předem; hotovo za pár minut.",fmtKeepP:"19 $ · jednorázově",fmtKeepC:"Vytvořit vzpomínku ▸",
-    priSub:"Pro jednu oslavu, nebo — pokud jste DJ, moderátor, organizátor či místo konání — přejděte na měsíční plán a využijte ho u každé akce. Ceny v USD.",
+    priSub:"Platíte jen za akce, které pořádáte. Žádný měsíční poplatek. DJové, moderátoři, organizátoři a místa konání: první akce zdarma, pak 4 $ za akci. Ceny v USD.",
     prG1:"Za akci",prG2:"Měsíčně — pro DJ, moderátory, organizátory a místa",
     prBasicT:"Základní",prBasicU:" / akce",prBasicD:"Čistá zeď pro jednu oslavu.",prBasicA:"Až 30 příspěvků",prBasicB:"Fotky + texty",prBasicC:"Automatické posouvání na obrazovce",
     prPlusT:"Plus",prPlusU:" / akce",prPlusD:"Více hostů, s prezentací.",prPlusA:"Až 100 příspěvků",prPlusB:"Fotky + texty",prPlusC:"Prezentace na obrazovce",
@@ -1619,7 +1619,7 @@ const HOME_I18N={
     heroLead:"Gäste scannen einen Code oder tippen auf ein Tablet, hinterlassen eine Nachricht oder ein Foto, und es erscheint live auf dem Bildschirm — eine Wand voller Botschaften, die den ganzen Abend für den wichtigen Menschen wächst. Hochzeiten, runde Geburtstage, Ruhestand, Gedenkfeiern und mehr.",
     cta1:"Jetzt erstellen — kostenlos testen",cta2:"Live-Wand ansehen ▸",heroNote:"Keine App für Gäste · Auf jedem Handy · Dein Event, deine Farben.",
     howPill:"So funktioniert's",howH2:"In drei Schritten zur Wand voller Liebe",fmtPill:"Wähle dein Erlebnis",fmtH2:"Eine Plattform, viele Wege, einen Moment zu ehren",
-    priPill:"Live-Erinnerungswand · Preise",priH2:"Einfache Preise — pro Event oder monatlich",vibPill:"Eine Plattform, jeder Anlass",vibH2:"Jede Wand, im Stil des Moments",
+    priPill:"Live-Erinnerungswand · Preise",priH2:"Einfache Preise — pro Event",vibPill:"Eine Plattform, jeder Anlass",vibH2:"Jede Wand, im Stil des Moments",
     howSub:"In wenigen Minuten eingerichtet. Den Rest erledigen die Gäste.",
     step1T:"Event erstellen",step1B:"Nenne die geehrte Person, wähle den Anlass und deine Farben. Deine Wand ist sofort bereit.",
     step2T:"Gäste hinterlassen Botschaften",step2B:"Teile einen QR-Code oder stelle ein Tablet an den Eingang. Gäste fügen in Sekunden eine Nachricht oder ein Foto hinzu — ganz ohne App.",
@@ -1632,7 +1632,7 @@ const HOME_I18N={
     fmtWallT:"Live-Erinnerungswand",fmtWallB:"Gäste posten live; Botschaften ziehen den ganzen Abend über die große Leinwand. Geburtstage, Hochzeiten, Ruhestand, Firmen.",fmtWallP:"Ab 9 $ / Event",fmtWallC:"Wand erstellen ▸",
     fmtMemT:"Gedenken & Nachruf",fmtMemB:"Für eine Trauerfeier oder Gedenkfeier — eine Lebensgeschichte und ein Nachruf, Kerzen anzünden, eine Lebenslinie und geteilte Erinnerungen. Ein bleibender Ort zum Erinnern, online aufbewahrt.",fmtMemP:"9 $ · einmalig",fmtMemC:"Gedenkseite erstellen ▸",
     fmtKeepT:"Erinnerungslied",fmtKeepB:"Ein Originallied nach ihrer Geschichte, mit ihren Fotos und dem Text in Bewegung. Text zuerst kostenlos lesen; in Minuten fertig.",fmtKeepP:"19 $ · einmalig",fmtKeepC:"Andenken erstellen ▸",
-    priSub:"Für eine einzelne Feier, oder — als DJ, Moderator, Planer oder Location — monatlich für jede Buchung. Preise in USD.",
+    priSub:"Sie zahlen nur für die Feiern, die Sie ausrichten. Keine Monatsgebühr. DJs, Moderatoren, Planer und Locations: erstes Event gratis, danach 4 $ pro Event. Preise in USD.",
     prG1:"Pro Event",prG2:"Monatlich — für DJs, Moderatoren, Planer & Locations",
     prBasicT:"Basis",prBasicU:" / Event",prBasicD:"Eine klare Wand für eine Feier.",prBasicA:"Bis zu 30 Beiträge",prBasicB:"Fotos + Texte",prBasicC:"Automatisch scrollende Leinwand",
     prPlusT:"Plus",prPlusU:" / Event",prPlusD:"Mehr Gäste, mit Diashow.",prPlusA:"Bis zu 100 Beiträge",prPlusB:"Fotos + Texte",prPlusC:"Diashow auf der Leinwand",

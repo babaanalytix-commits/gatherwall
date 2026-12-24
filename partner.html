@@ -148,7 +148,7 @@ function show(t){document.querySelectorAll('.tabs button').forEach(b=>b.classLis
 const KINDS={wedding:'Wedding',celebration:'Celebration',memorial:'Memorial',corporate:'Corporate',community:'Community memories',feedback:'Guest feedback'};
 
 function load(){
-  if(!PID||!KEY){ $('gate').style.display=''; return; }
+  if(!PID||!KEY){ $('gate').querySelector('h2').textContent='Partner log in'; $('gateMsg').innerHTML='Your dashboard opens from the private link in your welcome email. Lost it? Email <a href="mailto:hello@gatherwall.com?subject=Please%20resend%20my%20dashboard%20link">hello@gatherwall.com</a> and we\u2019ll resend it the same day.<br><br>Not a partner yet? <a href="/business.html#apply"><b>Get your first event free \u203a</b></a>'; $('gate').style.display=''; return; }
   call('me').then(r=>{
     if(!r.ok){ try{ localStorage.removeItem('gw_partner'); }catch(e){} $('gate').style.display=''; $('gateMsg').textContent=r.error||$('gateMsg').textContent; return; }
     P=r.p; render(); show(document.querySelector('.tabs button.on').dataset.t);
